@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <title>Adicionar Livro</title>
+  <link rel="stylesheet" href="/static/livraria/styles.css">
+</head>
+<body>
+  <h1>Adicionar Livro</h1>
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Salvar</button>
+    <a href="/" class="button secondary">Cancelar</a>
+  </form>
+</body>
+</html>
